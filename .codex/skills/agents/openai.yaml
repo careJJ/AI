@@ -1,0 +1,7 @@
+interface:
+  display_name: "AI Image Workflow"
+  short_description: "Priority-ordered faithful product cutouts with reflection no-hallucination, prop removal, square fitting, material constraints, image JSON, and generation prompts."
+  default_prompt: "Use $ai-image-workflow to create faithful white-background cutouts with this priority: real restoration, high-confidence support-prop removal, fixed-size uniform fit, reflection/unknown-material no-hallucination, material edge handling, then centering/beautification."
+
+policy:
+  allow_implicit_invocation: true

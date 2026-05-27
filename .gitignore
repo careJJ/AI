@@ -1,0 +1,35 @@
+# Local secrets and environment overrides
+.env
+.env.*
+*.local
+
+# OS and editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+tmp/
+temp/
+
+# Go build outputs
+*.exe
+*.dll
+*.so
+*.dylib
+*.test
+coverage.out
+
+# AI image tool runtime data
+AI作图-go/data/
+
+# Local one-off documents outside the app source
+技术部工作计划表任务情况报告.md
