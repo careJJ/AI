@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>考勤汇总生成工具</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <div>
+        <h1>考勤汇总生成工具</h1>
+        <p>每日统计表转换为考勤汇总表</p>
+      </div>
+      <div class="status-pill" id="runtimeStatus">就绪</div>
+    </header>
+
+    <section class="workspace">
+      <div class="upload-zone">
+        <label class="file-field">
+          <span>每日统计表</span>
+          <input id="sourceFile" type="file" accept=".xlsx,.xlsm" />
+        </label>
+        <label class="file-field secondary">
+          <span>补卡申请表</span>
+          <input id="patchFile" type="file" accept=".xlsx,.xlsm" />
+        </label>
+        <label class="file-field secondary">
+          <span>月度汇总表</span>
+          <input id="monthlyFile" type="file" accept=".xlsx,.xlsm" />
+        </label>
+        <button id="generateBtn" type="button" disabled>生成考勤汇总</button>
+      </div>
+
+      <div class="summary-grid" id="summaryGrid" aria-live="polite">
+        <div><span>源记录</span><strong>-</strong></div>
+        <div><span>员工</span><strong>-</strong></div>
+        <div><span>重名处理</span><strong>-</strong></div>
+        <div><span>输出</span><strong>-</strong></div>
+      </div>
+    </section>
+
+    <section class="log-panel">
+      <div class="panel-title">
+        <h2>处理状态</h2>
+        <button id="clearLogBtn" type="button">清空</button>
+      </div>
+      <ol id="logList"></ol>
+    </section>
+  </main>
+
+  <script src="./vendor/exceljs.min.js"></script>
+  <script src="./app.js?v=20260529-10"></script>
+</body>
+</html>

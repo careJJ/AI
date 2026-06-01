@@ -1,0 +1,42 @@
+# Dependencies and package caches
+node_modules/
+.npm/
+.pnpm-store/
+.yarn/
+
+# Build and runtime output
+dist/
+build/
+out/
+coverage/
+*.log
+*.tmp
+*.temp
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Office lock files
+~$*
+
+# Local spreadsheet data and generated reports in the workspace root
+/*.xlsx
+/*.xls
+/*.csv
+/*.html
+
+# Keep project-owned templates and assets under attendance-tool
+!attendance-tool/template.xlsx
